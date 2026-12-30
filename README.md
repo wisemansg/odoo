@@ -71,8 +71,8 @@ Below is an example of the **full generated documentation** for the **Stock on H
     <img src="https://img.shields.io/badge/Download%20PDF%20Report-Stock%20on%20Hand-B31B1B?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Download PDF Report" />
   </a>
   &nbsp;&nbsp;&nbsp;
-  <a href="https://github.com/wisemansg/odoo/raw/main/assets/Stock%20on%20Hand%20-%20As%20of%2012-30-2026.csv" download>
-    <img src="https://img.shields.io/badge/Download%20CSV%20%2F%20Excel%20Data-Stock%20on%20Hand-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" alt="Download CSV Report" />
+  <a href="https://github.com/wisemansg/odoo/raw/main/assets/Stock%20on%20Hand%20-%20As%20of%2012-30-2026.xlsx" download>
+    <img src="https://img.shields.io/badge/Download%20CSV%20%2F%20Excel%20Data-Stock%20on%20Hand-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" alt="Download Excel Report" />
   </a>
 </p>
 
