@@ -1,109 +1,106 @@
-#  Surface Topography Characterization of Superfinished Laser Cladded Surfaces🔍
+# Nordic Warehouse & Inventory Analytics (Odoo 20) 📦
 
 <p align="center">
+  <img src="https://img.shields.io/badge/Odoo-20.0%20Community-714B67?logo=odoo&logoColor=white" />
   <img src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/Confocal%20Microscopy-00BFFF?logo=electron&logoColor=white" />
-  <img src="https://img.shields.io/badge/Focus%20Variation%20Microscopy-4A7043?logo=materialdesign&logoColor=white" />
-  <img src="https://img.shields.io/badge/Surface%20Metrology-2E8B57?logo=standard&logoColor=white" />
-  <img src="https://img.shields.io/badge/Materials%20Science-8B4513?logo=materialdesign&logoColor=white" />
+  <img src="https://img.shields.io/badge/PostgreSQL-316192?logo=postgresql&logoColor=white" />
+  <img src="https://img.shields.io/badge/QWeb%20%26%20wkhtmltopdf-PDF%20Reports-B31B1B?logo=adobeacrobatreader&logoColor=white" />
+  <img src="https://img.shields.io/badge/Currency-NOK%20(Norway)-00205B?logo=googleanalytics&logoColor=white" />
+  <img src="https://img.shields.io/badge/License-LGPL--3.0-2E8B57" />
 </p>
 
 ---
 
-This project characterizes the 3D surface topography of laser cladded SS316L samples after ball burnishing and belt finishing using confocal and focus variation microscopy. The study analyzes the effect of superfinishing techniques on roughness parameters (Ra, Rz, Rpk, Rvk) and bearing area parameters with and without Gaussian filtering.
+Custom **Odoo 20 Community** reporting module built for interactive warehouse analytics, real-time stock valuation, inventory ageing, and automated PDF/CSV/Excel reporting. Configured and validated for Norwegian warehouse operations (`NOK` currency) at **Erasmus Mundus META4.O (Norway)** in Gjøvik, Innlandet.
 
 ## 1. Introduction
 
-The surface of a solid delimits its volume and defines the region where interactions with its environment occur. Surface topography characterization involves the systematic study and analysis of the physical features and variations present on the surface of a material or object. The motivation is to comprehensively understand, quantify, and describe the surface’s form, roughness, and waviness. This process is crucial for various scientific, engineering, and industrial applications, as surface topography directly impacts the functionality and performance of materials.
+Effective warehouse management requires instant visibility into stock levels, replenishment risks, and tied-up capital. Rather than relying solely on static backend lists, **Nordic Warehouse & Inventory Analytics** delivers a centralized, visual dashboard that turns raw inventory moves into actionable insights.
 
-Surface roughness is a second-order effect. Surface profiles are generated due to manufacturing technology used to produce surfaces. The four scales to characterize the functionality and integrity of the surface are:
-1. Shape
-2. Waviness
-3. Roughness
-4. Micro-roughness
+By combining real-time KPI cards with one-click exportable reports, warehouse managers can quickly audit:
+1. Current stock availability and reservations
+2. Replenishment and stock-out risks
+3. Overstock value and dead-stock exposure
+4. Ageing, transfers, and inventory adjustments
 
 ## 🎯 2. Objectives
 
-- Analyze the 3D topography characteristics by non-contact techniques.
-- Analyze the effect of super finishing techniques on roughness parameters.
-- To use the effect of the Gaussian filter on the topography analysis.
-- Analysis of waviness of Ball burnished and Belt finished surfaces.
+- Provide a unified **visual overview** of warehouse health through real-time KPI cards.
+- Detect **negative stock**, **overstock**, and **slow-moving/dead stock** before they impact operations.
+- Automate **reorder forecasting** across a 90-day planning horizon.
+- Enable **one-click multi-format exports** (PDF and CSV/Excel) with dynamic date, warehouse, and product filters.
 
-## 🛠️ 3. Materials and Methodology
+## 📊 3. System Overview & Visual Dashboards
 
-After the super-finishing processes on the laser cladding sample, three samples were selected for topography analysis:
-1. Belt finished cladded sample with 40 microns grains (BF 40)
-2. Ball burnished clad sample with different feed rates
-3. Ball Burnished substrate at 0.1 mm/min feed rate (SB 0.1)
+The visual overview below is the core of the module, organizing every critical inventory metric into interactive summary cards. Clicking any card opens its corresponding detailed analytical view and export options.
 
-The surface of both samples was analyzed by confocal microscope and focus variation microscope.
+### Figure 1: Core Stock Health, Risk & Replenishment Dashboard
 
-![Cladded Sample Ball Burnished](https://github.com/wisemansg/surface_topography_characterization/raw/main/assets/Cladded%20sample%20ball%20burnished%20at%20different%20feed.jpeg)
+![Odoo Inventory Overview Dashboard - Figure 1](https://github.com/wisemansg/odoo/raw/main/assets/01.png)
 
-**Figure 1**: Cladded sample ball burnished at different feed
+**Figure 1: Core Stock Health, Risk & Replenishment Overview.** Highlights **Stock on Hand** (19 products, 3,926.00 units, 397.00 reserved, 0 mismatches), **Negative Stock** (0 negative lines), **Reorder Report** (1 rule below minimum, 225.00 units to order), **Stock-out Forecast** (90.0-day horizon), **Overstock** (`kr 1,502,620.50` excess value), and **Slow-Moving & Dead Stock** (19 unused SKUs).
 
-![Cladded Sample under Microscopes](https://github.com/wisemansg/surface_topography_characterization/raw/main/assets/Cladded%20sample%20under%20(a)%20confocal%20microscope%20and%20(b)%20focus%20vision%20microscope.jpeg)
+---
 
-**Figure 2**: Cladded sample under (a) confocal microscope and (b) focus vision microscope
+### Figure 2: Stock Ageing, Transfers & Adjustments Dashboard
 
-![3D Topography Methodology](https://github.com/wisemansg/surface_topography_characterization/raw/main/assets/Overview%20of%203D%20topography%20methodology.jpeg)
+![Odoo Inventory Overview Dashboard - Figure 2](https://github.com/wisemansg/odoo/raw/main/assets/02.png)
 
-**Figure 3**: Overview of 3D topography methodology
+**Figure 2: Stock Ageing, Transfers & Adjustments Overview.** Tracks **Stock Ageing** (3,926.00 units on hand, 0.1-day average age, 0.00 units older than 90 days), **Transfers** (23 scheduled, 23 to do, 23 late), and **Adjustments & Scrap** (3,926.00 found, 0.00 lost/scrapped, +3,926.00 net change).
 
-## 📊 4. Results and Discussion
+### Snapshot of Live Metrics (`As of 12/30/2026`)
 
-### Confocal Microscopy
+| Module Card | Key Metric | Value | Status |
+| :--- | :--- | :--- | :--- |
+| **Stock on Hand** | Products / Units / Reserved | `19` / `3,926.00` / `397.00` | `0` mismatches |
+| **Negative Stock** | Negative Lines / Missing Units | `0` / `0.00` | Healthy |
+| **Reorder Report** | Below Minimum / Units to Order | `1` / `225.00` | Action needed |
+| **Stock-out Forecast** | Out of Stock / 30-Day Run-out | `0` / `0` | Stable (90-day horizon) |
+| **Overstock** | Excess Value / Share | `kr 1,502,620.50` / `100.0%` | `19` unused items |
+| **Slow-Moving & Dead Stock** | Dead Stock Products / Units | `19` / `3,926.00` | Review required |
+| **Stock Ageing** | Average Age / > 90 Days | `0.1 days` / `0.00` | Fresh stock |
+| **Transfers** | Total / To Do / Late | `23` / `23` / `23` | Backlog alert |
+| **Adjustments & Scrap** | Found / Lost / Scrapped | `3,926.00` / `0.00` / `0.00` | `+3,926.00` net change |
 
-![Ra and Rz Comparison](https://github.com/wisemansg/surface_topography_characterization/raw/main/assets/Comparison%20of%20Ra%20and%20Rz%20with%20ball%20burnishing%20(a)%20before%20and%20(b)%20after%20applying%20the%20filter.jpeg)
+## 📥 4. Full Documentation Downloads (Stock on Hand)
 
-**Figure 4**: Comparison of Ra and Rz with ball burnishing (a) before and (b) after applying the filter
+Below is an example of the **full generated documentation** for the **Stock on Hand** overview report (`As of 12/30/2026`), grouped by **Category → Product** (`Furniture/Office`: 19 products totaling **3,926.00 on hand**, **397.00 reserved**, and **3,529.00 available units**). Click either button below to download the file directly:
 
-![Feed Rate vs Roughness](https://github.com/wisemansg/surface_topography_characterization/raw/main/assets/(a)%20Illustration%20of%20the%20relationship%20between%20Feed%20Rate%20and%20Surface%20Roughness%20(b)%20Zoomed-in%20graph%20for%20Ra%20and%20Ra%20filtered%20values..jpeg)
+<p align="center">
+  <a href="https://github.com/wisemansg/odoo/raw/main/assets/Stock%20on%20Hand%20-%20As%20of%2012-30-2026.pdf" download>
+    <img src="https://img.shields.io/badge/Download%20PDF%20Report-Stock%20on%20Hand-B31B1B?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Download PDF Report" />
+  </a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://github.com/wisemansg/odoo/raw/main/assets/Stock%20on%20Hand%20-%20As%20of%2012-30-2026.csv" download>
+    <img src="https://img.shields.io/badge/Download%20CSV%20%2F%20Excel%20Data-Stock%20on%20Hand-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" alt="Download CSV Report" />
+  </a>
+</p>
 
-**Figure 5**: (a) Illustration of the relationship between Feed Rate and Surface Roughness (b) Zoomed-in graph for Ra and Ra filtered values
+## 🚀 5. Key Features & Real-World Applications
 
-![Rvk and Rpk Comparison](https://github.com/wisemansg/surface_topography_characterization/raw/main/assets/(a)%20Comparison%20of%20Rvk%20and%20Rvk%20filtered%20and%20(b)%20Comparison%20of%20Rpk%20and%20Rpk%20filtered%20with%20ball%20burnishing%2C%20Substrate%2C%20Finish%20Turning%2C%20and%20Belt%20Finishing%20before%20and%20after%20applying%20the%20filter.jpeg)
+- **Real-Time Stock Dashboards:** Interactive KPI cards and collapsible category/warehouse tables for Stock on Hand, Stock by Warehouse, and Inventory Summary.
+- **Inventory Optimization & Risk Audits:** Built-in reporting for Slow-Moving & Dead Stock, Stock Ageing, Negative Stock alerts, Overstock, and Reorder Forecasting.
+- **ABC & FSN Classification:** Automated inventory categorization to prioritize high-value and fast-moving SKUs.
+- **Multi-Format Export:** One-click export to formatted PDF (via `wkhtmltopdf` QWeb templates) and spreadsheet-ready `.csv`/`.xlsx` files with dynamic date, warehouse, and product filters.
+- **Localized Nordic Configuration:** Configured and validated for Norwegian warehouse operations (`NOK` currency, Gjøvik, Innlandet regional setup).
 
-**Figure 6**: (a) Comparison of Rvk and Rvk filtered and (b) Comparison of Rpk and Rpk filtered
+## 🛠️ 6. Tech Stack
 
-![Topography Images](https://github.com/wisemansg/surface_topography_characterization/raw/main/assets/The%20topography%20image%20using%20confocal%20microscopy%20after%20(a)%20Finish%20Turning-%20FT%200.2%20(b)%20Ball%20burnishing%20-%20BB%200.2%20(c)%20and%20Belt%20finishing%20-%20BF%2040.jpeg)
+- **Framework:** Odoo 20.0 (Community Edition)
+- **Backend:** Python 3, Odoo ORM
+- **Frontend & Reporting:** XML (QWeb templates & menu views), `wkhtmltopdf`, CSV/XLSX export engine
+- **Database:** PostgreSQL
 
-**Figure 7**: The topography image using confocal microscopy after (a) Finish Turning (b) Ball burnishing (c) Belt finishing
+## ⚙️ 7. Installation
 
-### Focus Variation Microscopy
+1. Clone or download this repository into your Odoo `custom_addons` (or `server/odoo/addons`) directory.
+2. Ensure the dependency module `om_report_engine` and core `stock` module are available in your addons path.
+3. Restart your Odoo server service (`odoo-server-20.0`).
+4. Activate **Developer Mode** in Odoo (`Settings -> Activate the developer mode`).
+5. Navigate to **Apps -> Update Apps List**, search for **Nordic Warehouse & Inventory Analytics** (`om_inventory_reports`), and click **Activate**.
 
-![Ra and Rz Observation](https://github.com/wisemansg/surface_topography_characterization/raw/main/assets/(a)%20Observation%20of%20Ra%20and%20(b)%20Rz%20with%20ball%20burnishing%20and%20before%20and%20after%20applying%20the%20filter.jpeg)
+## 📌 8. Credits & License
 
-**Figure 8**: (a) Observation of Ra and (b) Rz with ball burnishing and before and after applying the filter
-
-![Rvk and Rpk Observation](https://github.com/wisemansg/surface_topography_characterization/raw/main/assets/Observation%20of%20Rvk%20and%20Rpk%20with%20ball%20burnishing.jpeg)
-
-**Figure 9**: Observation of Rvk and Rpk with ball burnishing
-
-![Roughness and Topography Profile](https://github.com/wisemansg/surface_topography_characterization/raw/main/assets/Roughness%20and%20topography%20profile%20of%20(a)%20Ball%20Burnishing%20Substrate%20-%20SB%200.1%20(b)%20Ball%20Burnished%20of%20Cladded%20Sample%20-%20BB%200.2%20(c)%20Belt%20Finished%20Sample%20BF%2040.jpeg)
-
-**Figure 10**: Roughness and topography profile of (a) Ball Burnishing Substrate (b) Ball Burnished Cladded Sample (c) Belt Finished Sample
-
-## 🚀 Real-World Applications of Surface Topography Characterization
-
-Surface topography characterization using advanced non-contact techniques (confocal and focus variation microscopy) plays a critical role in modern industry. Key real-world applications include:
-
-- **Aerospace Components**: Optimizing surface finish of turbine blades, landing gear, and structural parts to improve fatigue life, reduce drag, and enhance aerodynamic performance.
-- **Automotive Industry**: Enhancing wear resistance and sealing properties of engine cylinders, pistons, gears, and brake components through precise control of roughness and bearing parameters.
-- **Medical Implants**: Ensuring proper osseointegration and biocompatibility of orthopedic implants, dental screws, and prosthetics by tailoring surface texture for cell adhesion and reduced wear debris.
-- **Additive Manufacturing**: Post-process quality control of laser cladded and 3D printed parts to validate surface integrity before service.
-- **Precision Tooling & Molds**: Improving mold release, product quality, and tool life in injection molding and die casting.
-- **Lubrication and Tribology**: Designing surfaces that retain lubricant (via controlled valleys - Rvk) while minimizing friction (controlled peaks - Rpk).
-- **Research & Development**: Correlating manufacturing parameters with functional performance in advanced materials and coatings.
-
-## 📌 5. Conclusions
-
-3D measurements were made for mapping Surface Topography using Confocal Microscopy and Focus Variation Microscopy on Ball Burnished, and Belt finished samples of laser clad with Stainless steel 316L on C45 Steel. The signature observed is that as the feed rate increases, the roughness parameter Ra increases. Meanwhile, Rz tends to decrease and increase for the Ball Burnishing operation with 3D measurements. There is a variation among the values obtained from the 2D profilometer for Ra and Rz for both operations. The Belt finished surface is observed to be slightly rougher than the ball-burnished surface. When the skewness parameter Ssk is negative(-ve), the valley is more dominant than the peak over the area.
-
-## 🛠️ Tools & Methods Used
-
-- Confocal Microscopy
-- Focus Variation Microscopy
-- MountainsMap Expert Software (Gaussian filtering)
-- Python for data analysis
-
+- **Author & Maintainer:** Wiseman Siriro.
+- **License:** LGPL-3.0
+```
